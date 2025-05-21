@@ -1,0 +1,13 @@
+<svg width="200" height="80" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="80" fill="none"/>
+  <g transform="translate(20, 10) scale(0.8)">
+    <path d="M20 25H25V35H30V25H35V45H20V25Z" fill="white"/>
+    <path d="M45 25C45 25 55 25 55 35C55 45 45 45 45 45V25ZM45 35H50C50 35 50 40 45 40V35Z" fill="white"/>
+    <path d="M20 50H55V55H20V50Z" fill="white"/>
+    <path d="M70 25H105V30H70V25Z" fill="white"/>
+    <path d="M70 35C70 35 80 35 80 45C80 55 70 55 70 55V35ZM70 45H75C75 45 75 50 70 50V45Z" fill="white"/>
+    <path d="M90 35V55H95V45H100V55H105V35H90Z" fill="white"/>
+    <text x="40" y="65" font-family="Arial" font-size="10" fill="white">DIGITAL MARKETING</text>
+    <text x="60" y="75" font-family="Arial" font-size="10" fill="white">AGENCY</text>
+  </g>
+</svg>
